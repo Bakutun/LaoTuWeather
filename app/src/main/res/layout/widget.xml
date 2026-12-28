@@ -1,0 +1,10 @@
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent" android:background="#59508F" android:clipToOutline="true">
+  <ViewFlipper android:layout_width="match_parent" android:layout_height="match_parent" android:autoStart="true" android:flipInterval="350">
+    <ImageView android:id="@+id/f0" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+    <ImageView android:id="@+id/f1" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+    <ImageView android:id="@+id/f2" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+    <ImageView android:id="@+id/f3" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop"/>
+  </ViewFlipper>
+  <TextView android:id="@+id/place" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textStyle="bold" android:shadowColor="#AA000000" android:shadowDy="3" android:shadowRadius="6" android:layout_marginStart="12dp" android:layout_marginTop="8dp" android:layout_marginEnd="100dp" android:maxLines="1" android:ellipsize="end" android:textSize="13sp"/>
+  <TextView android:id="@+id/temp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textStyle="bold" android:shadowColor="#AA000000" android:shadowDy="3" android:shadowRadius="6" android:layout_gravity="end" android:layout_marginEnd="12dp" android:layout_marginTop="4dp" android:textSize="34sp"/>
+</FrameLayout>
